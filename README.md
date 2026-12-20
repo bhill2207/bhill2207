@@ -1,16 +1,17 @@
-## Hi there 👋
+## Ben Hill
+Statistics @ University of Michigan (B.S. expected 2029) · Scituate, MA
 
-<!--
-**bhill2207/bhill2207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a sophomore studying statistics and applying to the Ross School of Business minor. I'm interested in statistical modeling, quantitative research, and data science, especially using data to answer business and sports questions.
 
-Here are some ideas to get you started:
+### Currently working on
+- NBA salary value model: which players are over- or underpaid relative to their production (Python, SQL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+Python (pandas, NumPy) · SQL · R · Excel
+
+### Outside of class
+Running, golf, and travel. Love spending time with friends/family
+
+### Contact
+[LinkedIn](www.linkedin.com/in/benjamin-hill-0a7aab395) · bfhill@umich.edu
+
